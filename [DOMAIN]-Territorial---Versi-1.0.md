@@ -1,9 +1,9 @@
-# Thunder Territorial V 1.0 (Wilayah Indonesia)
+##  Thunder Territorial V 1.0 (Wilayah Indonesia)
 
-## Menampilkan data Provinsi
+### Menampilkan data Provinsi
 
-## Menampilkan data Kabupaten/Kota
+### Menampilkan data Kabupaten/Kota
 
-## Menampilkan data Kecamatan
+### Menampilkan data Kecamatan
 
-## Menampilkan data Kelurahan/Desa
+### Menampilkan data Kelurahan/Desa
